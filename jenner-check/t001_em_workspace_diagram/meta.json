@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_em_workspace_diagram",
+  "source_file": "Code and Scripts/Code Scripts of SAS Enterprise Miner.sas",
+  "source_blob_sha": "b2e7d6791f22cf1cf015a30c7e6ceaa91439514b",
+  "source_commit": "848f43ed9dce45ea46b2b557074e6e15615a3091",
+  "notes": "Enterprise Miner diagram export: builds the workspace, nodes, nodeprops, connect and actions tables. script.sas is the source file up to its final %em5batch call, which hands the tables to Enterprise Miner itself; no other edits."
+}
